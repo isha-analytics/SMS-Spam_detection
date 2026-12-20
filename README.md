@@ -67,18 +67,14 @@ TF-IDF (Term Frequency-Inverse Document Frequency) is used to convert text messa
 
 The model achieved the following results on the test dataset:
 
-Evaluation Metric - Score
-Accuracy - 97.97%
-Precision - 98.25%
-Recall - 85.50%
-F1 Score - 91.43%
-ROC-AUC - 99.35%
+Evaluation Metric - Score 
 
-Confusion Matrix
+Accuracy - 97.97% 
+Precision - 98.25% 
+Recall - 85.50% 
+F1 Score - 91.43% 
+ROC-AUC - 99.35% 
 
-| Predicted Ham| Predicted Spam
-Actual Ham| 901| 2
-Actual Spam| 19| 112
 
 🌐 Streamlit Web Application
 
